@@ -84,7 +84,6 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 20px;
 }
 .add-user{
   background: rgb(255, 199, 208);
@@ -95,6 +94,9 @@
 }
 .card-container .add-user{
   justify-self: start;
+  align-self: center;
+  width: fit-content;
+  height: fit-content;
   margin-top: 0;
   padding: 10px 15px;
 }
@@ -151,7 +153,12 @@
   display: grid;
   grid-template-rows: repeat(2, 1fr);
 }
+.table-responsive{
+  width: 100%;
+  overflow: auto;
+}
 .user-table{
+  min-width: 650px;
   width: 100%;
   margin-top: 30px;
   border-collapse: collapse;
@@ -256,4 +263,52 @@ label {
 .btn-form:hover{
   background: rgb(255, 83, 106);
   color: white;
+}
+
+
+@media (max-width: 768px) {
+  .app{
+    flex-direction: column;
+  }
+  .sidebar{
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+  .sidebar-menu{
+    flex-direction: row;
+    gap: 10px;
+  }
+  .menu-item{
+    flex: 1;
+    text-align: center;
+  }
+  .menu-kanan{
+    padding: 15px;
+  }
+  .card-container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .header h1{
+    font-size: 30px;
+  }
+  .header{
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .header-profile{
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-container{
+    grid-template-columns: 1ffr;
+  }
+  .card-container .add-user{
+    justify-self: start;
+  }
+  .header h1{
+    font-size: 25px;
+  }
 }

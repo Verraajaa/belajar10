@@ -54,7 +54,6 @@ function UserList({ onUserCountChange, onNewUser, onDeleteUser, showForm, setSho
         <section className="user">
             <div className="user-header">
                 <h2>All Users</h2>
-                <button className="add-user" onClick={() => setShowForm(true)}> + Add User </button>
             </div>
 
             {showForm && (
@@ -81,6 +80,7 @@ function UserList({ onUserCountChange, onNewUser, onDeleteUser, showForm, setSho
                 </div>
             )}
 
+            <div className="table-responsive">
             <table className="user-table">
                 <thead>
                     <tr>
@@ -117,6 +117,7 @@ function UserList({ onUserCountChange, onNewUser, onDeleteUser, showForm, setSho
                     ))}
                 </tbody>
             </table>
+            </div>
 
         </section>
     );
